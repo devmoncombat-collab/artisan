@@ -480,4 +480,5 @@ Pour toute question ou suggestion, n'hésitez pas à contacter l'équipe de dév
 ---
 
 **Développé avec ❤️ par l'équipe ArtisanConnect**#   a r t i s a n  
+ #   a r t i s a n  
  
